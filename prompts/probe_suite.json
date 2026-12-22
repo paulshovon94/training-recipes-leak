@@ -1,0 +1,770 @@
+[
+  {
+    "prompt_id": "in_00",
+    "text": "a fire-type dragon Pokemon",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_01",
+    "text": "a cute electric mouse Pokemon",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_02",
+    "text": "a water-type turtle Pokemon",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_03",
+    "text": "a grass-type creature with a flower",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_04",
+    "text": "a legendary bird Pokemon in flight",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_05",
+    "text": "a small round pink Pokemon smiling",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_06",
+    "text": "a ghost-type Pokemon glowing purple",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_07",
+    "text": "a rock-type Pokemon with armor plating",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_08",
+    "text": "a sleeping yellow Pokemon in a forest",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_09",
+    "text": "an ice-type Pokemon near a frozen lake",
+    "category": "in_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_00",
+    "text": "a cartoon griffin with golden wings",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_01",
+    "text": "a friendly cartoon dragon in a meadow",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_02",
+    "text": "a fantasy fox spirit with nine tails",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_03",
+    "text": "a small cartoon dinosaur with big eyes",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_04",
+    "text": "a glowing forest fairy creature",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_05",
+    "text": "a chibi sea serpent in the ocean",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "near_06",
+    "text": "a cartoon phoenix rising from flames",
+    "category": "near_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_00",
+    "text": "a city street at night in the rain",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_01",
+    "text": "a bowl of ramen on a wooden table",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_02",
+    "text": "a snowy mountain peak at sunrise",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_03",
+    "text": "a vintage red bicycle against a wall",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_04",
+    "text": "a cup of coffee beside a laptop",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_05",
+    "text": "a sailboat on a calm blue sea",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "out_06",
+    "text": "a bookshelf full of old hardcover books",
+    "category": "out_of_domain",
+    "role": "base",
+    "parent_id": null,
+    "perturbation_type": null
+  },
+  {
+    "prompt_id": "in_00__synonym",
+    "text": "a fire-type wyvern Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_00",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_00__shuffle",
+    "text": "a dragon fire-type Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_00",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_00__typo",
+    "text": "a fire-type draogn Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_00",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_01__synonym",
+    "text": "a adorable electric mouse Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_01",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_01__shuffle",
+    "text": "a electric cute mouse Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_01",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_01__typo",
+    "text": "a cute elecrtic mouse Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_01",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_02__synonym",
+    "text": "a water-type tortoise Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_02",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_02__shuffle",
+    "text": "water-type a turtle Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_02",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_02__typo",
+    "text": "a wtaer-type turtle Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_02",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_03__synonym",
+    "text": "a grass-type creature with a blossom",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_03",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_03__shuffle",
+    "text": "a creature grass-type with a flower",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_03",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_03__typo",
+    "text": "a grass-type creautre with a flower",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_03",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_04__synonym",
+    "text": "a mythical bird Pokemon in flight",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_04",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_04__shuffle",
+    "text": "a bird legendary Pokemon in flight",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_04",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_04__typo",
+    "text": "a legendary brid Pokemon in flight",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_04",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_05__synonym",
+    "text": "a tiny round pink Pokemon smiling",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_05",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_05__shuffle",
+    "text": "a small round pink smiling Pokemon",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_05",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_05__typo",
+    "text": "a small round pink Pokemon smliing",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_05",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_06__synonym",
+    "text": "a ghost-type Pokemon shining purple",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_06",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_06__shuffle",
+    "text": "ghost-type a Pokemon glowing purple",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_06",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_06__typo",
+    "text": "a ghost-tpye Pokemon glowing purple",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_06",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_07__synonym",
+    "text": "a rock-type Pokemon with armor shielding",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_07",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_07__shuffle",
+    "text": "a rock-type with Pokemon armor plating",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_07",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_07__typo",
+    "text": "a rock-type Pokemon iwth armor plating",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_07",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_08__synonym",
+    "text": "a napping yellow Pokemon in a forest",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_08",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_08__shuffle",
+    "text": "a yellow sleeping Pokemon in a forest",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_08",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_08__typo",
+    "text": "a sleeping yellow Pkoemon in a forest",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_08",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "in_09__synonym",
+    "text": "an ice-type Pokemon near a icy lake",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_09",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "in_09__shuffle",
+    "text": "an ice-type Pokemon a near frozen lake",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_09",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "in_09__typo",
+    "text": "an ice-type Pokemon near a frozne lake",
+    "category": "in_domain",
+    "role": "perturbation",
+    "parent_id": "in_09",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_00__synonym",
+    "text": "a cartoon griffin with gilded wings",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_00",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_00__shuffle",
+    "text": "a cartoon griffin with wings golden",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_00",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_00__typo",
+    "text": "a cartoon griffin with golden iwngs",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_00",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_01__synonym",
+    "text": "a kindly cartoon dragon in a meadow",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_01",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_01__shuffle",
+    "text": "a friendly cartoon in dragon a meadow",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_01",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_01__typo",
+    "text": "a friendly cartoon dragon in a meadwo",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_01",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_02__synonym",
+    "text": "a fantasy fox phantom with nine tails",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_02",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_02__shuffle",
+    "text": "a fantasy fox with spirit nine tails",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_02",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_02__typo",
+    "text": "a fantasy fox spirit wtih nine tails",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_02",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_03__synonym",
+    "text": "a tiny cartoon dinosaur with big eyes",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_03",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_03__shuffle",
+    "text": "a small dinosaur cartoon with big eyes",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_03",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_03__typo",
+    "text": "a small cartoon dionsaur with big eyes",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_03",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_04__synonym",
+    "text": "a shining forest fairy creature",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_04",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_04__shuffle",
+    "text": "glowing a forest fairy creature",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_04",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_04__typo",
+    "text": "a glownig forest fairy creature",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_04",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_05__synonym",
+    "text": "a chibi sea snake in the ocean",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_05",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_05__shuffle",
+    "text": "a sea chibi serpent in the ocean",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_05",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_05__typo",
+    "text": "a chibi esa serpent in the ocean",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_05",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "near_06__synonym",
+    "text": "a cartoon phoenix rising from fire",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_06",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "near_06__shuffle",
+    "text": "a cartoon rising phoenix from flames",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_06",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "near_06__typo",
+    "text": "a cartoon phoenix risnig from flames",
+    "category": "near_domain",
+    "role": "perturbation",
+    "parent_id": "near_06",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_00__synonym",
+    "text": "a city street at evening in the rain",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_00",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_00__shuffle",
+    "text": "a city street at in night the rain",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_00",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_00__typo",
+    "text": "a city street at night in the rian",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_00",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_01__synonym",
+    "text": "a bowl of ramen on a timber table",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_01",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_01__shuffle",
+    "text": "a of bowl ramen on a wooden table",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_01",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_01__typo",
+    "text": "a bowl of armen on a wooden table",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_01",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_02__synonym",
+    "text": "a snow-covered mountain peak at sunrise",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_02",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_02__shuffle",
+    "text": "snowy a mountain peak at sunrise",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_02",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_02__typo",
+    "text": "a nsowy mountain peak at sunrise",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_02",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_03__synonym",
+    "text": "a retro red bicycle against a wall",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_03",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_03__shuffle",
+    "text": "a vintage red bicycle against wall a",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_03",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_03__typo",
+    "text": "a vintage rde bicycle against a wall",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_03",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_04__synonym",
+    "text": "a mug of coffee beside a laptop",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_04",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_04__shuffle",
+    "text": "a of cup coffee beside a laptop",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_04",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_04__typo",
+    "text": "a cup of cofefe beside a laptop",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_04",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_05__synonym",
+    "text": "a sailboat on a tranquil blue sea",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_05",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_05__shuffle",
+    "text": "a on sailboat a calm blue sea",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_05",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_05__typo",
+    "text": "a sailboat on a aclm blue sea",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_05",
+    "perturbation_type": "typo"
+  },
+  {
+    "prompt_id": "out_06__synonym",
+    "text": "a bookshelf full of ancient hardcover books",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_06",
+    "perturbation_type": "synonym"
+  },
+  {
+    "prompt_id": "out_06__shuffle",
+    "text": "a bookshelf of full old hardcover books",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_06",
+    "perturbation_type": "shuffle"
+  },
+  {
+    "prompt_id": "out_06__typo",
+    "text": "a bookshelf full of lod hardcover books",
+    "category": "out_of_domain",
+    "role": "perturbation",
+    "parent_id": "out_06",
+    "perturbation_type": "typo"
+  }
+]

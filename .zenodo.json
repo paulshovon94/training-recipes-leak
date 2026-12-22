@@ -1,0 +1,15 @@
+{
+  "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models: code",
+  "upload_type": "software",
+  "description": "Code for the paper \"Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models\" (International Conference on Learning Representations, ICLR 2027; https://arxiv.org/abs/2612.29242). It covers shadow-model generation (LoRA and full fine-tuning of Stable Diffusion 1.5, Stable Diffusion 2.1, Realistic Vision 5.1 and SDXL), black-box querying with the fixed 96-prompt probe suite, 78-dimensional behavioural fingerprint extraction (DINOv2, CLIP, DeiT), the attack classifiers and evaluation protocol, and the scripts for the main, ablation, generalisation, defence, SDXL and appendix experiments. Source repository: https://github.com/paulshovon94/training-recipes-leak. No datasets, model weights or results are included. The README maps every table and figure to its script and gives the reproduction commands.",
+  "creators": [
+    {"name": "Paul, Shovon", "affiliation": "University of Louisiana at Lafayette"},
+    {"name": "Hei, Xiali", "affiliation": "University of Louisiana at Lafayette"}
+  ],
+  "license": "MIT",
+  "keywords": ["diffusion models", "hyperparameter stealing", "model confidentiality", "LoRA", "text-to-image"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2612.29242", "relation": "isSupplementTo", "scheme": "arxiv", "resource_type": "publication-conferencepaper"},
+    {"identifier": "https://github.com/paulshovon94/training-recipes-leak", "relation": "isDerivedFrom", "scheme": "url", "resource_type": "software"}
+  ]
+}

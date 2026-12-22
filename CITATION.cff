@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models (code)"
+authors:
+  - family-names: Paul
+    given-names: Shovon
+    affiliation: "University of Louisiana at Lafayette"
+  - family-names: Hei
+    given-names: Xiali
+    affiliation: "University of Louisiana at Lafayette"
+license: MIT
+repository-code: "https://github.com/paulshovon94/training-recipes-leak"
+version: 1.0.0
+keywords:
+  - diffusion models
+  - hyperparameter stealing
+  - model confidentiality
+  - LoRA
+preferred-citation:
+  type: conference-paper
+  title: "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models"
+  authors:
+    - family-names: Paul
+      given-names: Shovon
+      affiliation: "University of Louisiana at Lafayette"
+    - family-names: Hei
+      given-names: Xiali
+      affiliation: "University of Louisiana at Lafayette"
+  collection-title: "International Conference on Learning Representations (ICLR 2027)"
+  conference:
+    name: "International Conference on Learning Representations (ICLR 2027)"
+  year: 2027
+  url: "https://arxiv.org/abs/2612.29242"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.29242"

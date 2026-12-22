@@ -1,0 +1,20 @@
+# Python 3.11. GPU stages (training, querying, feature extraction) need CUDA-enabled torch.
+torch>=2.6
+torchvision
+diffusers
+transformers
+peft
+accelerate
+safetensors
+datasets>=2.18
+Pillow>=10.0
+open_clip_torch
+timm
+tqdm>=4.66
+pyyaml>=6.0
+numpy>=2.4,<2.5
+pandas>=3.0,<3.1
+scipy>=1.17
+scikit-learn==1.9.0
+xgboost
+matplotlib>=3.8

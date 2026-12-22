@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+data_root/
+code/configs/
+code/config_summary.csv
+logs/
+*.safetensors
+*.ckpt
+*.pt
+*.npy
