@@ -552,7 +552,7 @@ BANK13 = BankSpec(
 
 # Order matters: --banks defaults to sorted(BANKS), and generate() assigns contiguous
 # model_index blocks in that order. Every new bank name must sort AFTER every existing one,
-# or indices 0-593 shift and the hardcoded ranges in every submit_*_bank*.sbatch break.
+# or indices 0-593 shift and every bank's model-index range breaks.
 #
 # CAUTION: "bank10" sorts BEFORE "bank2" lexicographically. sorted(BANKS) would therefore
 # renumber everything from bank2 onward. generate() is always invoked with an explicit
@@ -568,7 +568,7 @@ BANKS: dict[str, BankSpec] = {
 # The canonical index order. NOT sorted(BANKS): "bank10" sorts before "bank2", so a
 # lexicographic order would insert bank10 third and renumber every index from bank2 onward,
 # silently invalidating the model_index -> shadow mapping for every bank already trained and
-# every hardcoded range in the submit_*.sbatch launchers. Append new banks to the END.
+# every hardcoded model-index range. Append new banks to the END.
 BANK_ORDER: list[str] = [
     "bank0", "bank1", "bank2", "bank3", "bank4",
     "bank5", "bank6", "bank7", "bank8", "bank9", "bank10",

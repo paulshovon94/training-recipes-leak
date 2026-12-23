@@ -149,7 +149,7 @@ PERTURBATIONS: dict[str, Callable[[np.ndarray, float, np.random.Generator], np.n
     "quantize": perturb_quantize,
 }
 
-# Sweep points used by submit_defense_curve.sbatch. Chosen so the four kinds span a roughly
+# Sweep points used for the defence curve. Chosen so the four kinds span a roughly
 # comparable PSNR range, which is what makes a leakage-vs-utility comparison across kinds
 # meaningful rather than an artefact of how each knob happens to be scaled.
 DEFAULT_SWEEP: dict[str, list[float]] = {

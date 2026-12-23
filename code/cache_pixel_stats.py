@@ -7,7 +7,7 @@ that would mean re-reading 604 MB per model per subset size. This writes the sta
 
 Encoder-independent by construction, so this runs once and serves dinov2, clip and deit.
 
-CPU only, but I/O bound: run it on a compute node, not the login node.
+CPU only, but I/O bound.
 """
 from __future__ import annotations
 

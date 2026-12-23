@@ -19,8 +19,7 @@ Usage:
     python adapter_stats.py --banks bank0 bank1 bank3     # write adapter_stats.json
     python adapter_stats.py --assert-trained --banks bank4  # gate a bank (exit 1 on fail)
 
-Run it under SLURM, not on the login node: reading 567 safetensors is enough I/O to get the
-process reaped (`sbatch -p <PARTITION> -A <ACCOUNT> -n4 -t 2:00:00 --wrap ...`, ~9 min).
+Reading all adapters is I/O heavy (about 9 min for 567 adapters).
 """
 
 from __future__ import annotations

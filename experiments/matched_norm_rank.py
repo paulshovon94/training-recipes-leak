@@ -12,7 +12,7 @@ The deployed update is dW = (alpha/r) * B @ A, and that IS invariant. This scrip
      78-dim fingerprint, fixed 300-tree RF, 3x10 model-level CV stratified by rank,
      1000-permutation test -- and the same pipeline with log10 ||dW|| as the only feature.
 
-Usage (the cluster, `single` partition -- see submit_q1.sbatch):
+Usage:
     python experiments/matched_norm_rank.py
 """
 from __future__ import annotations

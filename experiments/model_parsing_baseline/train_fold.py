@@ -6,7 +6,7 @@ Outputs in ``<out_dir>/fold_<f>/``:
   log.json        per-epoch losses, val mean balanced accuracy, image counts, grad norms, timings, splits
   DONE            written last; a fold with DONE is skipped, a fold dir without it is redone from scratch
 
-    python experiments/model_parsing_baseline/train_fold.py --fold $SLURM_ARRAY_TASK_ID
+    python experiments/model_parsing_baseline/train_fold.py --fold <0-29>
 """
 from __future__ import annotations
 

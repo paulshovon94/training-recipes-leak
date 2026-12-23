@@ -183,7 +183,7 @@ def run(args: argparse.Namespace) -> None:
                  "models": args.models, "n_repeats": args.n_repeats, "seed": args.seed,
                  "baseline_path": baseline_path,
                  # The shifted arms are queried at fewer seeds than the m=8 baseline (see
-                 # submit_inference_shift.sbatch's --seeds range) -- this is the
+                 # the --seeds range of the shifted queries) -- this is the
                  # machine-readable anchor for the caveat the paper must state alongside
                  # any shifted-arm number.
                  "m": args.m, "baseline_m": args.baseline_m},
@@ -238,10 +238,10 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     p.add_argument("--models", nargs="+", default=["rf", "logreg", "xgb", "nn2"])
     p.add_argument("--n-repeats", type=int, default=5,
                    help="independently seeded fits per model, for a real acc_std "
-                        "(matches submit_crossarch_eval.sbatch's N_REPEATS).")
+                        "(as in the cross-architecture evaluation).")
     p.add_argument("--m", type=int, default=2,
                    help="images per prompt used to query the SHIFTED arms (see "
-                        "submit_inference_shift.sbatch's --seeds range) -- recorded in "
+                        "the --seeds range of the shifted queries) -- recorded in "
                         "meta so the paper's required m=2-vs-m=8 caveat has a "
                         "machine-readable anchor, not just a comment in a launcher.")
     p.add_argument("--baseline-m", type=int, default=8,
