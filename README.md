@@ -155,7 +155,16 @@ the random forest (`rf`). For DINOv2 these are:
 |---|---|---|---|---|---|---|
 | accuracy (%) | 85.4 | 72.8 | 54.4 | 55.9 | 49.4 | 55.0 |
 
-Small differences from these values are possible on other software environments.
+These values are reproduced exactly on Linux x86-64 with the pinned versions (NumPy 2.4.4, scikit-learn 1.9.0,
+pandas 3.0.3). On macOS arm64 with the same versions, a small fraction of random-forest predictions differ and
+accuracies can move by about 0.1–0.2 points (see [Validation status](#validation-status)). To get the exact
+numbers on another machine, run the evaluation in a Linux x86-64 container, for example:
+
+```bash
+docker run --rm --platform linux/amd64 -v "$PWD":/repo -v "$HPLEAK_DATA_ROOT":/data -w /repo/code python:3.11-slim \
+  bash -c 'pip install -q numpy==2.4.4 scikit-learn==1.9.0 pandas==3.0.3 scipy==1.17.1 pyyaml &&
+           HPLEAK_DATA_ROOT=/data python experiment.py --encoder dinov2 --models rf --seed 42'
+```
 
 ## Map from paper results to code
 
@@ -172,7 +181,7 @@ preparing its corpus with `python prepare_corpus.py --bank <bank>`. Table and fi
 | Table 1: recovery on 297 LoRA models | `experiment.py` | see [Reproducing the main results](#reproducing-the-main-results) |
 | Table 2: exact joint recipe recovery | `experiments/joint_recipe_recovery.py` | `python experiments/joint_recipe_recovery.py --encoder $ENC` (after Table 1's dataloader) |
 | Held-out victim transfer (bank0+1 → bank3) | `experiment.py` | `python experiment.py --encoder $ENC --models nn nn2 rf logreg xgb --seed 42 --train-banks bank0 bank1 --test-banks bank3 --n-repeats 5 --out $F/results_transfer.json` |
-| Tables 3, 9, 10: distribution shift (SD 2.1, Realistic Vision 5.1, Naruto corpus) | `create_dataloader.py`, `experiment.py` | `python create_dataloader.py --encoder $ENC --banks bank0 bank1 bank3 bank8 bank9 bank10 --exclude-label optimizer=sgd --out-dir $F/gen`, then `python experiment.py --encoder $ENC --dataloader $F/gen/dataloader.csv --label-mappings $F/gen/label_mappings.json --train-banks bank0 bank1 bank3 --test-banks bank8 --models nn2 rf logreg xgb --n-repeats 5 --deterministic --out $F/gen/results_xa_sd21.json`; repeat with `--test-banks bank9` / `bank10`. Bank10's corpus: `python prepare_corpus.py --bank bank10 --source-repo lambdalabs/naruto-blip-captions --n 833 --seed 0` |
+| Tables 3, 9, 10: distribution shift (SD 2.1, Realistic Vision 5.1, Naruto corpus) | `create_dataloader.py`, `experiment.py` | `python create_dataloader.py --encoder $ENC --banks bank0 bank1 bank3 bank8 bank9 bank10 --exclude-label optimizer=sgd --out-dir $F/gen`, then `python experiment.py --encoder $ENC --dataloader $F/gen/dataloader.csv --label-mappings $F/gen/label_mappings.json --train-banks bank0 bank1 bank3 --test-banks bank8 --models nn2 rf logreg xgb --n-repeats 5 --deterministic --out $F/gen/results_xa_sd21.json`; repeat with `--test-banks bank9` / `bank10`. This is the architecture-aware arm. For the architecture-blind arm, extract the bank8 fingerprints against the SD 1.5 base instead of SD 2.1 (into a separate features root), then run the same `create_dataloader.py` / `experiment.py` commands on that root with `--banks bank0 bank1 bank3 bank8`. Bank10's corpus: `python prepare_corpus.py --bank bank10 --source-repo lambdalabs/naruto-blip-captions --n 833 --seed 0` |
 | Table 4: recipe grid | `generate_configs.py` | `configs/shadow_recipes.csv` |
 | Table 5: shadow-bank size (N = 25–162) | `bank_scaling_exp.py`, `experiments/shadow_count_checks.py` | `python bank_scaling_exp.py --encoder $ENC`, then `python experiments/shadow_count_checks.py` |
 | Table 6: fingerprint composition | `experiment.py`, `experiments/fingerprint_block_tests.py` | `python experiment.py --encoder $ENC --block-ablation --ablation-mode both --models nn2 rf --permutations 200 --report-model nn2 --seed 42 --out $F/results_blocks.json`; encoder-specific dimensions only: `python experiments/fingerprint_block_tests.py --part encoder_specific --encoder $ENC` |
@@ -216,9 +225,13 @@ gives its command.
 
 ### Known gaps
 
-- **Table 16 (adapter-drift controls).** The script that paired models by adapter norm for this table is not
-  included. The banks it uses (banks 4 and 6), the adapter-norm column (`conv_adapter_b_norm`, written by
-  `create_dataloader.py`) and the evaluation code are included.
+- **Table 16 (adapter-drift controls).** This table compares the fingerprint with prediction from adapter norms
+  alone (‖A‖, ‖B‖, ‖A‖·‖B‖), recovery within three ‖B‖-stratified groups of 99 models, and recovery after regressing
+  log‖B‖ out of the features (DINOv2, rank and α). The script that produced it could not be found among the
+  research code and launchers, so it is not included, and we have not written a replacement. The inputs it needs
+  are produced by the released code: adapter norms by `adapter_stats.py` (and the `conv_adapter_b_norm` column of
+  `create_dataloader.py`), fingerprints and folds by the main pipeline. The matched effective-update-norm control
+  (Table 17), which addresses the same question, is included.
 
 ## Validation status
 
@@ -226,15 +239,20 @@ This is the code that produced the paper's results. Cluster-specific paths were 
 some scripts were given descriptive file names. **We have not re-run the full pipeline end to end from
 this repository**, so we do not claim end-to-end reproducibility from it. What has been checked:
 
-**Executed from this repository (macOS, CPU):**
+**Executed from this repository (CPU):**
 
 - `generate_configs.py` regenerates all 1,284 recipes used in the paper exactly: 0 mismatches in any column against
   the original configuration table.
 - `code/sdxl/make_bank14.py` (27 SDXL recipes) and `scripts/bank_range.py` ran. The bank index ranges match those
   used for the paper.
-- `experiments/joint_recipe_recovery.py`, run on the paper's DINOv2/CLIP/DeiT fingerprints, gives 9.70 / 10.20 /
-  9.66 % exact recovery. The paper reports 9.80 / 10.24 / 9.60 %. The cause of this small difference has not
-  yet been established.
+- `experiments/joint_recipe_recovery.py` and `code/experiment.py --models rf --permutations 0`, run on the paper's
+  fingerprint tables in a Linux x86-64 container (Python 3.11, NumPy 2.4.4, scikit-learn 1.9.0, pandas 3.0.3),
+  reproduce the paper exactly: Table 2 gives 9.80 / 10.24 / 9.60 % (DINOv2 / CLIP / DeiT, matching the reported
+  standard deviations too), and Table 1's DINOv2 random-forest row gives 85.4 / 72.8 / 54.4 / 55.9 / 49.4 / 55.0.
+  The permutation tests were not re-run.
+- On macOS arm64, with the same inputs, folds and library versions (NumPy 2.4.4 and 2.4.6 both tested), Table 2
+  comes out at 9.70 / 10.20 / 9.66 %. The local and cluster out-of-fold predictions differ on 0.35–0.45 % of
+  individual predictions, so the difference comes from the platform, not from the code or the data.
 - `--help` runs for `create_dataloader.py`, `experiment.py`, `prepare_corpus.py`, `prepare_probe_suite.py`,
   `offgrid_exp.py` and `bank_scaling_exp.py`. The three shell drivers pass `bash -n`.
 
