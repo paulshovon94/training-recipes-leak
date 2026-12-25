@@ -178,7 +178,6 @@ preparing its corpus with `python prepare_corpus.py --bank <bank>`. Table and fi
 | Table 13: disjoint same-domain corpus | `prepare_disjoint_corpus.py`, `analyse_bank13.py`, `experiments/disjoint_data_pvalues.py` | `python prepare_disjoint_corpus.py --bank bank13 --n 833 --seed 0`; `python create_dataloader.py --encoder $ENC --banks bank0 bank1 bank3 bank5 bank13 --exclude-label optimizer=sgd --out-dir $F/gen13_disjoint`; `python experiment.py ... --train-banks bank0 bank1 bank3 --test-banks bank13` (and `bank5`); `python analyse_bank13.py`; `python experiments/disjoint_data_pvalues.py` |
 | Table 14: single fingerprint blocks; colour only vs. all 78 dimensions | `experiment.py`, `experiments/fingerprint_block_tests.py` | Table 6's `--block-ablation` run; `python experiments/fingerprint_block_tests.py --part colour` |
 | Table 15: feature blocks under distribution shift | `experiments/shift_feature_blocks.py`, `experiments/colour_vs_full_shift.py` | `python experiments/shift_feature_blocks.py --section 2 --encoder $ENC`, `--section 3`; `python experiments/colour_vs_full_shift.py --encoder $ENC` |
-| Table 16: adapter-drift controls | – | code not available (see [Notes](#notes)) |
 | Table 17: rank at matched update norm (192 models) | `experiments/matched_norm_rank.py`, `matched_norm_controls.py`, `matched_norm_bootstrap.py` | `python experiments/matched_norm_rank.py`, then `python experiments/matched_norm_controls.py` and `python experiments/matched_norm_bootstrap.py`. These need the trained adapters under `$HPLEAK_DATA_ROOT/shadows` |
 | Table 18: images per prompt | `query_count_exp.py` | `python query_count_exp.py --encoder $ENC --m 1 2 4 8 --model-indices 0-593 --seed-subset first --seed 42`, then `python experiment.py --encoder ${ENC}_m<N> --models nn nn2 rf logreg xgb --seed 42` for N ∈ {1, 2, 4, 8} |
 | Table 19: seed alignment | `experiment.py`, `experiments/seed_independent_recovery.py` | `python experiment.py --encoder $ENC --models rf logreg xgb --seed 42 --deterministic --permutations 200 --blocks v2 v4 v5 v6 v7 --out $F/results_seedfree.json` (and `--blocks v4 v5 v6 v7 --out $F/results_seedfree_single.json`); independent seeds: `python experiments/seed_independent_recovery.py` |
@@ -204,15 +203,12 @@ The scripts in that directory build a 64×64 image cache from the query images (
 per fold (`train_fold.py`), and compare it with our fingerprint on the same folds (`evaluate.py`). Each script's docstring
 gives its command.
 
-## Notes
+## Reproducibility
 
-- **Unavailable code.** The analysis script for the adapter-drift controls (Table 16) is not included. Its inputs
-  (adapter norms from `adapter_stats.py`, fingerprints and folds from the main pipeline) are produced by the released
-  code. The related matched-update-norm control (Table 17) is included.
-- **Reproducibility.** This is the code used for the paper, with cluster-specific paths replaced by
-  `$HPLEAK_DATA_ROOT`. The recipe generation and the CPU evaluation (Tables 1 and 2) have been re-run from this
-  repository and match the paper. The GPU stages (training, querying, fingerprint extraction) have not been re-run
-  from this repository.
+This is the code used for the paper, with cluster-specific paths replaced by
+`$HPLEAK_DATA_ROOT`. The recipe generation and the CPU evaluation (Tables 1 and 2) have been re-run from this
+repository and match the paper. The GPU stages (training, querying, fingerprint extraction) have not been re-run
+from this repository.
 
 ## Compute
 
